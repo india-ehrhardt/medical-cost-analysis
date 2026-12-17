@@ -1,5 +1,7 @@
 # Medical Cost Analysis and Predictive Modeling
 
+[View the complete Python analysis and predictive modeling notebook](medical_cost_analysis.ipynb)
+
 ## Project overview
 This project explores how demographic, lifestyle, and geographic characteristics are associated with medical insurance charges and evaluates a multiple linear regression model for predicting charges. The objective is to identify cost patterns, assess predictive performance, and explore whether a simpler model can retain comparable explanatory power.
 
