@@ -31,6 +31,14 @@ McCoy, S. (2024). *Murach's Python for data science* (2nd ed.). Murach.
 
 [Official textbook and downloadable data resources](https://www.murach.com/shop/murach-s-python-for-data-science-2nd-edition-detail)
 
+### Data availability
+
+The original CSV file is not distributed with this repository because redistribution permissions have not been independently verified.
+
+To reproduce the analysis, obtain `insurance.csv` from the linked textbook resources and place it in the same directory as `medical_cost_analysis.ipynb`.
+
+The notebook retains the original analytical outputs and visualizations for review without requiring access to the dataset.
+
 ## Methodology
 - Exploratory data analysis and visualization
 - BMI categorization and regional comparisons
