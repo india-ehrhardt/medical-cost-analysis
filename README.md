@@ -30,6 +30,27 @@ The `insurance.csv` dataset contains 1,338 records and seven original variables:
 
 The full model explained approximately 79.6% of the variance in held-out charges for the reported split. Five predictors achieved nearly the same R² in the exploratory feature-selection comparison. Residual patterns indicate that the linear model does not perform equally well across all observations.
 
+
+## Analytical visualizations
+
+### Medical charges by smoking status
+
+Average medical charges were approximately 3.8 times higher for smokers than non-smokers in the dataset.
+
+![Medical Charges by Smoking Status](charges_by_smoking_status.png)
+
+### Medical charges by age and BMI category
+
+Comparing medical charges across age and BMI categories illustrates how demographic and health-related characteristics are associated with healthcare costs.
+
+![Medical Charges by Age and BMI Category](charges_by_age_and_bmi.png)
+
+### Model performance and feature selection
+
+The exploratory feature selection analysis demonstrated that five predictors achieved nearly the same test R² as the full eight-predictor model, suggesting an opportunity to reduce model complexity. Further validation is required to confirm this result.
+
+![Model Scores by Number of Predictors](model_scores_by_predictors.png)
+
 ## Business implications and limitations
 The analysis illustrates how cost segmentation and predictive modeling can support exploratory healthcare cost analysis. The observed associations do not establish causality or justify individual clinical or insurance decisions. Feature counts were compared using the test set, so the comparison is exploratory; future work should select features through training-set cross-validation and evaluate the final model on untouched data. Additional error metrics and external validation would be needed before operational use.
 
