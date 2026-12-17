@@ -6,7 +6,29 @@
 This project explores how demographic, lifestyle, and geographic characteristics are associated with medical insurance charges and evaluates a multiple linear regression model for predicting charges. The objective is to identify cost patterns, assess predictive performance, and explore whether a simpler model can retain comparable explanatory power.
 
 ## Dataset
-The `insurance.csv` dataset contains 1,338 records and seven original variables: age, sex, BMI, number of children, smoking status, region, and medical charges. No missing values were identified. The original dataset is not included in this repository; obtain it from the original authorized source and place it alongside the notebook. Dataset provenance and redistribution permissions should be confirmed before publication.
+
+## Dataset
+
+The `insurance.csv` dataset contains 1,338 records and seven original variables:
+
+- Age
+- Sex
+- Body mass index (BMI)
+- Number of children
+- Smoking status
+- Geographic region
+- Medical insurance charges
+
+No missing values were identified during the initial data quality assessment.
+
+### Data source
+
+The dataset was obtained through Murach's downloadable textbook resources as part of undergraduate Business Intelligence coursework at Metropolitan State University of Denver.
+
+The analysis was conducted using Python in an Google Colab environment.
+
+The original dataset publisher and redistribution license have not been independently verified.
+
 
 ## Methodology
 - Exploratory data analysis and visualization
