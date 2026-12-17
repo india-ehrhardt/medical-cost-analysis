@@ -7,8 +7,6 @@ This project explores how demographic, lifestyle, and geographic characteristics
 
 ## Dataset
 
-## Dataset
-
 The `insurance.csv` dataset contains 1,338 records and seven original variables:
 
 - Age
@@ -23,12 +21,15 @@ No missing values were identified during the initial data quality assessment.
 
 ### Data source
 
-The dataset was obtained through Murach's downloadable textbook resources as part of undergraduate Business Intelligence coursework at Metropolitan State University of Denver.
+The dataset was obtained through the supplementary resources for Murach's Python for Data Science (2nd Edition) as part of undergraduate Business Intelligence coursework at Metropolitan State University of Denver.
 
-The analysis was conducted using Python in an Google Colab environment.
+The analysis was conducted using Python and Jupyter Notebook in an Anaconda environment.
 
-The original dataset publisher and redistribution license have not been independently verified.
+### Reference
 
+McCoy, S. (2024). *Murach's Python for data science* (2nd ed.). Murach.
+
+[Official textbook and downloadable data resources](https://www.murach.com/shop/murach-s-python-for-data-science-2nd-edition-detail)
 
 ## Methodology
 - Exploratory data analysis and visualization
